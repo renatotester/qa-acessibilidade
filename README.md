@@ -2,6 +2,12 @@
 
 [![Acessibilidade](https://github.com/renatotester/qa-acessibilidade/actions/workflows/a11y.yml/badge.svg)](https://github.com/renatotester/qa-acessibilidade/actions/workflows/a11y.yml)
 
+> **Portfólio QA · Projeto 3 de 5** · [ver todos](https://github.com/renatotester)
+>
+> **Nome:** Auditoria de acessibilidade (WCAG 2.2)  
+> **Função:** Garantir que pessoas com deficiência conseguem usar os apps: leitor de tela, teclado, contraste e tela de celular.  
+> **Habilidades:** axe-core · WCAG 2.2 AA · navegação por teclado · árvore de acessibilidade · painel de resultados · CI
+
 Testes automatizados de acessibilidade nos meus apps publicados e no site de demonstração do W3C.
 
 **[▶ Abrir o painel de acessibilidade](https://renatotester.github.io/qa-acessibilidade/)**: resultados atualizados a cada execução, com gráfico antes × depois e o relatório completo do Playwright.

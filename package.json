@@ -1,0 +1,15 @@
+{
+  "name": "qa-acessibilidade",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Testes de acessibilidade (WCAG 2.2 AA) com Playwright e axe-core",
+  "scripts": {
+    "test": "playwright test",
+    "relatorio": "node scripts/gerar-painel.js",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "1.65.2"
+  }
+}

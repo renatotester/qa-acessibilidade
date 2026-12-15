@@ -16,7 +16,7 @@ test.describe('Estrutura para leitores de tela', () => {
             - radio "Despesa" [checked]
             - radio "Receita"
           - textbox "Descrição"
-          - spinbutton "Valor (R$)"
+          - textbox "Valor (R$)"
           - combobox "Categoria"
           - button "Adicionar"
         - region "Lançamentos do mês"

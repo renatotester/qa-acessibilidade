@@ -2,7 +2,6 @@
 const MEUS_APPS = [
   { nome: 'FinaMoney', url: 'https://renatotester.github.io/finamoney/' },
   { nome: 'API de Pedidos (demo)', url: 'https://renatotester.github.io/Desafio_jitterbit/' },
-  { nome: 'VoiceBridge', url: 'https://renatotester.github.io/VoiceBridge-Access/' },
   { nome: 'Teste seu site', url: 'https://renatotester.github.io/autoqa-playwright/' },
 ];
 

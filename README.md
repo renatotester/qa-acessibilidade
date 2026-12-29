@@ -26,8 +26,6 @@ Testes automatizados de acessibilidade nos meus apps publicados e no site de dem
 
 | App | Problema | WCAG | Correção |
 |---|---|---|---|
-| VoiceBridge | 3 textos com contraste 4,3:1 e 3,1:1 (mínimo 4,5:1) | 1.4.3 | [291f62b](https://github.com/renatotester/VoiceBridge-Access/commit/291f62b) |
-| VoiceBridge | formulário passava da tela em 320 px | 1.4.10 | [23588e8](https://github.com/renatotester/VoiceBridge-Access/commit/23588e8) |
 | API de Pedidos | tabelas criavam rolagem lateral em 320 px | 1.4.10 | [93dcb84](https://github.com/renatotester/Desafio_jitterbit/commit/93dcb84) |
 
 - **Painel próprio** (`scripts/gerar-painel.js`) gerado a partir dos resultados JSON e publicado pelo CI toda segunda-feira e a cada push

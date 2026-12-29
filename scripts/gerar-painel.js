@@ -100,8 +100,6 @@ footer{color:var(--suave);font-size:.9rem}
   <section class="painel" aria-labelledby="t-casos">
     <h2 id="t-casos">Problemas que estes testes acharam nos meus apps, e já corrigi</h2>
     <ul class="casos">
-      <li><b>VoiceBridge:</b> 3 textos com contraste baixo (4,3:1 e 3,1:1; o mínimo é 4,5:1). WCAG 1.4.3. <a href="https://github.com/renatotester/VoiceBridge-Access/commit/291f62b">Ver correção</a></li>
-      <li><b>VoiceBridge:</b> o formulário passava da tela em celulares de 320 px. WCAG 1.4.10. <a href="https://github.com/renatotester/VoiceBridge-Access/commit/23588e8">Ver correção</a></li>
       <li><b>API de Pedidos:</b> tabelas e exemplos criavam rolagem lateral em 320 px. WCAG 1.4.10. <a href="https://github.com/renatotester/Desafio_jitterbit/commit/93dcb84">Ver correção</a></li>
     </ul>
   </section>
